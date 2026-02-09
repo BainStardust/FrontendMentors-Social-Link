@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/fonts/Inter-VariableFont_sint,wght.ttf")
+    format("truetype-variations");
+  font-weight: 400 600 700;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+  --neon-green: hsl(75, 94%, 57%);
+  --Grey-700: hsl(0, 0%, 20%);
+  --Grey-800: hsl(0, 0%, 12%);
+  --Grey-900: hsl(0, 0%, 8%);
+  --font-size: 14px;
+  --font-family: "Inter";
+}
+
+html {
+  -webkit-text-size-adjust: none; /* for iOS Safari */
+  text-size-adjust: none; /* for other mobile browsers */
+  scroll-behavior: smooth;
+}
+
+.profile-container {
+  background-color: hsl(185, 75%, 39%);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1rem;
+}
